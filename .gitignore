@@ -1,0 +1,6 @@
+practice.db
+*.db
+*.sqlite
+*.sqlite3
+output*.txt
+output*.csv
